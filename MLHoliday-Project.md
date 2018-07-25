@@ -1,0 +1,1 @@
+To create a bespoke holiday calculation / tracking app with the functionality to use individual holiday "years" unique to an employee or group instead of the standard "company/calender/tax year".
